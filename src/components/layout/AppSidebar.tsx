@@ -18,7 +18,7 @@ const menuItems = [
   { title: "Patients", url: "/patients", icon: Users },
   { title: "Doctors", url: "/doctors", icon: Stethoscope },
   { title: "Appointments", url: "/appointments", icon: Calendar },
-  { title: "Settings", url: "/settings", icon: Settings },
+  // { title: "Settings", url: "/settings", icon: Settings },
 ];
 
 export function AppSidebar() {
